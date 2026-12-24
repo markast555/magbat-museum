@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1220">
+<title>Magbat онлайн-музей</title>
+<link rel="icon" type="image/png" sizes="64x64" href="img/icon-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>body{margin:0;background:#0B1220;color:#E8EDF5;font-family:system-ui,sans-serif}.skip{position:absolute;left:-999px;top:0}</style>
+<link rel="stylesheet" href="css/style.css">
+<!--INLINE_CSS-->
+</head>
+<body>
+<a class="skip" href="#" data-skip>К основному содержимому</a>
+<header id="hdr" hidden></header>
+<main id="main" tabindex="-1"><div id="boot">Загрузка музея…</div></main>
+<button type="button" class="totop" id="totop" aria-label="Наверх" title="Наверх" tabindex="-1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4V45M11 20L24 4l13 16M24 8l-6 8v14l12-13M24 8l6 8v14L18 17"/></svg></button>
+<!--INLINE_IMGS-->
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+if(!window.MUSEUM_READY){var b=document.getElementById('boot');if(b)b.innerHTML='<h1>Не удалось загрузить файлы сайта</h1><p>Страница открыта без папок <b>css</b>, <b>js</b> и <b>img</b>. Откройте файл <b>magbat-museum-standalone.html</b> (весь сайт в одном файле) или распакуйте архив целиком и откройте <b>index.html</b> из папки.</p>'}
+</script>
+</body>
+</html>
