@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magbat — Онлайн-музей</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #080e1b;
+    color: #e8f4ff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(36px, 7vw, 64px);
+    color: #65caff;
+    margin-bottom: 12px;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    color: #9eafc5;
+    margin-bottom: 45px;
+    font-size: 17px;
+}
+
+.versions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111d30;
+    border: 1px solid #24415e;
+    border-radius: 16px;
+    padding: 30px 20px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #54baff;
+    background: #172941;
+}
+
+.card h2 {
+    color: #79ceff;
+    font-size: 24px;
+}
+
+.card p {
+    color: #a7b7cb;
+    min-height: 42px;
+}
+
+a {
+    display: block;
+    text-decoration: none;
+    color: #071321;
+    background: #65caff;
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+a:hover {
+    background: #a1e1ff;
+}
+
+footer {
+    color: #63758d;
+    margin-top: 45px;
+    font-size: 13px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>MAGBAT</h1>
+    <div class="subtitle">ОНЛАЙН-МУЗЕЙ</div>
+
+    <div class="versions">
+
+        <div class="card">
+            <h2>Версия 1</h2>
+            <p>Первая версия музея</p>
+            <a href="version-1/">Открыть музей</a>
+            <a href="version-1/magbat-museum-standalone.html">
+                Мобильная версия
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>Версия 2</h2>
+            <p>Вторая версия музея</p>
+            <a href="version-2/">Открыть музей</a>
+            <a href="version-2/magbat-museum-standalone.html">
+                Мобильная версия
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>Версия 3</h2>
+            <p>Третья версия музея</p>
+            <a href="version-3/">Открыть музей</a>
+            <a href="version-3/magbat-museum-standalone.html">
+                Мобильная версия
+            </a>
+        </div>
+
+    </div>
+
+    <footer>MAGBAT ONLINE MUSEUM</footer>
+</div>
+
+</body>
+</html>
